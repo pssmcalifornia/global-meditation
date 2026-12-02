@@ -1,0 +1,52 @@
+[
+  {
+    "file": "music/waterfall.mp3",
+    "title": "Waterfall",
+    "approved": true
+  },
+  {
+    "file": "music/waves.mp3",
+    "title": "Waves",
+    "approved": true
+  },
+  {
+    "file": "music/forest.mp3",
+    "title": "Forest",
+    "approved": true
+  },
+  {
+    "file": "music/mountains.mp3",
+    "title": "Mountains",
+    "approved": true
+  },
+  {
+    "file": "music/air-blowing.mp3",
+    "title": "Air blowing",
+    "approved": true
+  },
+  {
+    "file": "music/fire.mp3",
+    "title": "Fire",
+    "approved": true
+  },
+  {
+    "file": "music/sky.mp3",
+    "title": "Sky",
+    "approved": true
+  },
+  {
+    "file": "music/earth.mp3",
+    "title": "Earth",
+    "approved": true
+  },
+  {
+    "file": "music/instrumental.mp3",
+    "title": "Instrumental music",
+    "approved": true
+  },
+  {
+    "file": "music/ringing-bells.mp3",
+    "title": "Ringing bells",
+    "approved": true
+  }
+]
